@@ -1,0 +1,48 @@
+# Configuration file for the robot
+# Current Support: UR10, UR5, UR3, UR16e, UR10e, UR5e, UR3e
+# Tested for: UR10 
+# Ref: https://www.universal-robots.com/articles/ur/application-installation/dh-parameters-for-calculations-of-kinematics-and-dynamics/
+UR10:
+  theta:
+    j1: 0
+    j2: 0
+    j3: 0
+    j4: 0
+    j5: 0
+    j6: 0
+  a:
+    j1: 0
+    j2: -0.612
+    j3: -0.5723
+    j4: 0
+    j5: 0
+    j6: 0
+  d:
+    j1: 0.1273
+    j2: 0
+    j3: 0
+    j4: 0.163941
+    j5: 0.1157
+    j6: 0.0922
+  alpha:
+    j1: pi/2
+    j2: 0
+    j3: 0
+    j4: pi/2
+    j5: -pi/2
+    j6: 0
+  mass:
+    j1: 7.1
+    j2: 12.7
+    j3: 4.27
+    j4: 2
+    j5: 2
+    j6: 0.365
+  com:
+    j1: [0.021, 0.000, 0.027]
+    j2: [0.38, 0.000, 0.158]
+    j3: [0.24, 0.000, 0.068]
+    j4: [0.000, 0.007,0.018]
+    j5: [0.000, 0.007, 0.018]
+    j6: [0.000, 0.000, -0.026]
+
